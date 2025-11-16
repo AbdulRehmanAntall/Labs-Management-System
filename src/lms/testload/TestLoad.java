@@ -134,7 +134,7 @@ public class TestLoad {
         // Load and display TimeSheetEntries
         try {
             System.out.println("\n--- TimeSheet Entries ---");
-            List<TimeSheetEntry> timeSheetEntries = BinaryStore.loadTimeSheetEntries("src/timesheets.bin");
+            List<TimeSheetEntry> timeSheetEntries = BinaryStore.loadTimeSheetEntries("timesheets.bin");
             if (timeSheetEntries.isEmpty()) {
                 System.out.println("No timesheet entries found or file missing.");
             } else {
