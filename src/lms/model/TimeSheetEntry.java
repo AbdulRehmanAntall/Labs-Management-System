@@ -1,4 +1,4 @@
-package lms.models;
+package lms.model;
 import java.io.Serializable;
 import java.time.LocalDateTime;
 
