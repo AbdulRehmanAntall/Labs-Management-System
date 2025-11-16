@@ -1,0 +1,16 @@
+# Ignore compiled class files
+*.class
+
+# Ignore binary/serialized files
+*.bin
+
+# Ignore IDE folders (optional, if using IntelliJ, Eclipse, VS Code)
+.idea/
+.vscode/
+*.iml
+*.project
+*.classpath
+
+# Ignore build folders
+/out/
+/target/
