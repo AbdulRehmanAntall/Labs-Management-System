@@ -10,8 +10,8 @@ public class Session implements Serializable {
     private LocalDateTime actualEnd;
     private boolean isMakeup;
 
-    public Session(String sessionId, int weekNumber, LocalDateTime actualStart,
-                   LocalDateTime actualEnd, boolean isMakeup) {
+        public Session(String sessionId, int weekNumber, LocalDateTime actualStart,
+                    LocalDateTime actualEnd, boolean isMakeup) {
         this.sessionId = sessionId;
         this.weekNumber = weekNumber;
         this.actualStart = actualStart;
