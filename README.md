@@ -531,6 +531,6 @@ This project is developed for academic purposes as part of the Software Design a
 
 ---
 
-**Developed by**: SDA Project Team  
+**Developed by**: Abdul Rehman Antall and Faizan Tanveer
 **Version**: 1.0  
 **Last Updated**: 2025
