@@ -32,6 +32,7 @@ public class Section implements Serializable {
     public Schedule getWeeklySchedule() { return weeklySchedule; }
     public List<Session> getSessions() { return sessions; }
 
+    public void setCourse(Course course) { this.course = course; }
     public void setInstructor(Instructor instructor) { this.instructor = instructor; }
     public void setTaList(List<TA> taList) { this.taList = taList; }
     public void setRoom(Room room) { this.room = room; }
