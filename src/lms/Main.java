@@ -410,17 +410,16 @@ BinaryStore.save((Serializable) db.getTimeSheetEntries(), "timesheets.bin");
             switch (choice) {
                 case 1 -> {
                     boolean export = askExport();
-                    hodReportService.printWeeklyScheduleReport(export, promptFilePath(export));
+                    hodReportService.printWeeklyScheduleReport(export);
                 }
                 case 2 -> {
                     boolean export = askExport();
-                    hodReportService.printWeeklyFilledTimeSheetReport(export, promptFilePath(export));
+                    hodReportService.printWeeklyFilledTimeSheetReport(export);
                 }
                 case 3 -> {
                     String sectionId = readLine("Enter Section ID");
                     boolean export = askExport();
-                    String filePath = promptFilePath(export);
-                    hodReportService.printSemesterTimeSheetForSection(sectionId, export, filePath);
+                    hodReportService.printSemesterTimeSheetForSection(sectionId, export);
                 }
                 case 0 -> stay = false;
                 default -> System.out.println("Invalid option.");

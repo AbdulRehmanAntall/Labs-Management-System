@@ -18,7 +18,10 @@ public class HODReportService extends BaseService {
     private static final DateTimeFormatter DATE_TIME_FORMATTER =
             DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm");
 
-    public void printWeeklyScheduleReport(boolean exportCsv, String filePath) {
+    // Default CSV file name
+    private static final String CSV_FILE_NAME = "report.csv";
+
+    public void printWeeklyScheduleReport(boolean exportCsv) {
         List<String> headers = List.of("Section", "Course", "Instructor", "Room", "TAs", "Weekly Schedule");
         List<List<String>> rows = db.getSections()
                 .stream()
@@ -36,17 +39,20 @@ public class HODReportService extends BaseService {
                                 : "Not Scheduled"
                 ))
                 .collect(Collectors.toList());
+
         ConsoleTableFormatter.printTable("Weekly Lab Schedule Report", headers, rows);
-        if (exportCsv && filePath != null) {
-            CsvExporter.export(filePath, headers, rows);
+
+        if (exportCsv) {
+            CsvExporter.export(CSV_FILE_NAME, headers, rows);
         }
     }
 
-    public void printWeeklyFilledTimeSheetReport(boolean exportCsv, String filePath) {
+    public void printWeeklyFilledTimeSheetReport(boolean exportCsv) {
         List<TimeSheetEntry> approvedEntries = db.getTimeSheetEntries()
                 .stream()
                 .filter(entry -> entry.getStatus() == TimeSheetEntry.EntryStatus.APPROVED)
                 .collect(Collectors.toList());
+
         Map<Integer, List<TimeSheetEntry>> grouped = approvedEntries
                 .stream()
                 .collect(Collectors.groupingBy(TimeSheetEntry::getWeekNumber));
@@ -74,12 +80,13 @@ public class HODReportService extends BaseService {
                         ))));
 
         ConsoleTableFormatter.printTable("Weekly Filled TimeSheet Report", headers, rows);
-        if (exportCsv && filePath != null) {
-            CsvExporter.export(filePath, headers, rows);
+
+        if (exportCsv) {
+            CsvExporter.export(CSV_FILE_NAME, headers, rows);
         }
     }
 
-    public void printSemesterTimeSheetForSection(String sectionId, boolean exportCsv, String filePath) {
+    public void printSemesterTimeSheetForSection(String sectionId, boolean exportCsv) {
         Section section = requireSection(sectionId);
         List<TimeSheetEntry> sectionEntries = db.getTimeSheetEntries()
                 .stream()
@@ -107,6 +114,7 @@ public class HODReportService extends BaseService {
                     entry.getRemarks() != null ? entry.getRemarks() : ""
             ));
         }
+
         rows.add(List.of(
                 section.getSectionId(),
                 "-",
@@ -124,8 +132,9 @@ public class HODReportService extends BaseService {
                 "Semester TimeSheet Report - Section " + section.getSectionId(),
                 headers,
                 rows);
-        if (exportCsv && filePath != null) {
-            CsvExporter.export(filePath, headers, rows);
+
+        if (exportCsv) {
+            CsvExporter.export(CSV_FILE_NAME, headers, rows);
         }
     }
 
@@ -138,4 +147,3 @@ public class HODReportService extends BaseService {
         return String.format("%.2f", hours);
     }
 }
-
