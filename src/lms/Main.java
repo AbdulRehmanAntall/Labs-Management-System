@@ -15,13 +15,15 @@ import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.time.format.DateTimeParseException;
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Scanner;
+import java.util.Set;
 import java.util.function.Consumer;
 import java.util.stream.Collectors;
 
 public class Main {
-
+    private static Set<String> missingFiles = new HashSet<>();
     private static final Scanner SCANNER = new Scanner(System.in);
     private static final DateTimeFormatter INPUT_FORMAT =
             DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm");
@@ -37,30 +39,99 @@ public class Main {
     }
 
     private static void bootstrapData() {
-        Database db = Database.getInstance();
-        loadCollection("buildings.bin", db::setBuildings);
-        loadCollection("rooms.bin", db::setRooms);
-        loadCollection("instructors.bin", db::setInstructors);
-        loadCollection("tas.bin", db::setTas);
-        loadCollection("courses.bin", db::setCourses);
-        loadCollection("sections.bin", db::setSections);
-        loadCollection("sessions.bin", db::setSessions);
-        loadCollection("aos.bin", db::setAcademicOfficers);
-        loadCollection("hods.bin", db::setHods);
-        loadCollection("schedules.bin", db::setSchedules);
-        loadCollection("timesheets.bin", db::setTimeSheetEntries);
+    Database db = Database.getInstance();
+    missingFiles.clear(); // reset the tracker
 
-        if (db.getBuildings().isEmpty() || db.getSections().isEmpty()) {
-            System.out.println("Initializing database with seed data...");
-            SeedData.seedDatabase();
-            persistAll(db);
-        }
+    // Try loading all collections
+    loadCollection("buildings.bin", db::setBuildings);
+    loadCollection("rooms.bin", db::setRooms);
+    loadCollection("instructors.bin", db::setInstructors);
+    loadCollection("tas.bin", db::setTas);
+    loadCollection("courses.bin", db::setCourses);
+    loadCollection("sections.bin", db::setSections);
+    loadCollection("sessions.bin", db::setSessions);
+    loadCollection("aos.bin", db::setAcademicOfficers);
+    loadCollection("hods.bin", db::setHods);
+    loadCollection("schedules.bin", db::setSchedules);
+    loadCollection("timesheets.bin", db::setTimeSheetEntries);
+
+    // Check if ALL empty (first run)
+    boolean allEmpty =
+            db.getBuildings().isEmpty() &&
+            db.getRooms().isEmpty() &&
+            db.getInstructors().isEmpty() &&
+            db.getTas().isEmpty() &&
+            db.getCourses().isEmpty() &&
+            db.getSections().isEmpty() &&
+            db.getSessions().isEmpty() &&
+            db.getAcademicOfficers().isEmpty() &&
+            db.getHods().isEmpty() &&
+            db.getSchedules().isEmpty() &&
+            db.getTimeSheetEntries().isEmpty();
+
+    if (allEmpty) {
+        System.out.println("First run → seeding entire database...");
+        SeedData.seedDatabase(db);
+        persistAll(db);
+        return;
     }
+
+    // PARTIAL SEED CASE
+    if (!missingFiles.isEmpty()) {
+        System.out.println("Partial data missing, seeding only missing files: " + missingFiles);
+
+        for (String file : missingFiles) {
+            switch (file) {
+                case "buildings.bin": db.setBuildings(SeedData.seedBuildings()); break;
+                case "rooms.bin": db.setRooms(SeedData.seedRooms(db.getBuildings())); break;
+                case "instructors.bin": db.setInstructors(SeedData.seedInstructors()); break;
+                case "tas.bin": db.setTas(SeedData.seedTAs()); break;
+                case "courses.bin": db.setCourses(SeedData.seedCourses()); break;
+                case "sections.bin": db.setSections(SeedData.seedSections(db.getCourses(), db.getInstructors(), db.getTas(), db.getRooms(), db.getSchedules())); break;
+                case "sessions.bin": db.setSessions(SeedData.seedSessions(db.getSections())); break;
+                case "aos.bin": db.setAcademicOfficers(SeedData.seedAOs()); break;
+                case "hods.bin": db.setHods(SeedData.seedHODs()); break;
+                case "schedules.bin": db.setSchedules(SeedData.seedSchedules()); break;
+                case "timesheets.bin": db.setTimeSheetEntries(SeedData.seedTimeSheetEntries(db.getSections())); break;
+            }
+        }
+
+        // Save only missing data
+        persistMissing(db);
+    }
+}
+private static void persistMissing(Database db) {
+    if (missingFiles.contains("buildings.bin"))
+        BinaryStore.save((Serializable) db.getBuildings(), "buildings.bin");
+    if (missingFiles.contains("rooms.bin"))
+        BinaryStore.save((Serializable) db.getRooms(), "rooms.bin");
+    if (missingFiles.contains("instructors.bin"))
+        BinaryStore.save((Serializable) db.getInstructors(), "instructors.bin");
+    if (missingFiles.contains("tas.bin"))
+        BinaryStore.save((Serializable) db.getTas(), "tas.bin");
+    if (missingFiles.contains("courses.bin"))
+        BinaryStore.save((Serializable) db.getCourses(), "courses.bin");
+    if (missingFiles.contains("sections.bin"))
+        BinaryStore.save((Serializable) db.getSections(), "sections.bin");
+    if (missingFiles.contains("sessions.bin"))
+        BinaryStore.save((Serializable) db.getSessions(), "sessions.bin");
+    if (missingFiles.contains("aos.bin"))
+        BinaryStore.save((Serializable) db.getAcademicOfficers(), "aos.bin");
+    if (missingFiles.contains("hods.bin"))
+        BinaryStore.save((Serializable) db.getHods(), "hods.bin");
+    if (missingFiles.contains("schedules.bin"))
+        BinaryStore.save((Serializable) db.getSchedules(), "schedules.bin");
+    if (missingFiles.contains("timesheets.bin"))
+        BinaryStore.save((Serializable) db.getTimeSheetEntries(), "timesheets.bin");
+}
 
     private static <T> void loadCollection(String file, Consumer<List<T>> consumer) {
         List<T> data = BinaryStore.load(file);
         if (data != null) {
             consumer.accept(data);
+        }
+        else{
+            missingFiles.add(file);
         }
     }
 
@@ -370,12 +441,17 @@ BinaryStore.save((Serializable) db.getTimeSheetEntries(), "timesheets.bin");
             System.out.println("No sections available.");
             return;
         }
-        List<String> headers = List.of("Section", "Course", "Instructor", "Room", "Weekly Schedule");
+        List<String> headers = List.of("Section", "Course", "Instructor","TAs", "Room", "Weekly Schedule");
         List<List<String>> rows = sections.stream()
                 .map(section -> List.of(
                         section.getSectionId(),
                         section.getCourse() != null ? section.getCourse().getCourseCode() : "-",
                         section.getInstructor() != null ? section.getInstructor().getName() : "-",
+                        section.getTaList() != null && !section.getTaList().isEmpty()
+                                ? section.getTaList().stream()
+                                    .map(TA::getName)
+                                    .collect(Collectors.joining(", "))
+                                : "-",
                         section.getRoom() != null ? section.getRoom().toString() : "-",
                         section.getWeeklySchedule() != null ? section.getWeeklySchedule().toString() : "-"))
                 .collect(Collectors.toList());

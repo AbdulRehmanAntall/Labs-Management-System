@@ -36,6 +36,6 @@ public class Building implements Serializable {
 
     @Override
     public String toString() {
-        return name + " (Attendant: " + attendantName + ", Rooms: " + rooms.size() + ")";
+        return "id: " + buildingId + "  Name: " + name + " (Attendant: " + attendantName + ", Rooms: " + rooms.size() + ")\n" ;
     }
 }
