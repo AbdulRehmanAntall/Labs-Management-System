@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Detailed report on module Session-->
+<CCCC_Project>
+<module_summary>
+<lines_of_code value="25" level="0" />
+<lines_of_code_per_member_function value="******" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<McCabes_cyclomatic_complexity_per_member_function value="******" level="0" />
+<lines_of_code value="59" level="0" />
+<lines_of_code_per_member_function value="********" level="2" />
+<lines_of_code_per_line_of_comment value="0.424" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+<weighted_methods_per_class_unity value="10" level="0" />
+<weighted_methods_per_class_visibility value="0" level="0" />
+<depth_of_inheritance_tree value="1" level="0" />
+<number_of_children value="0" level="0" />
+<coupling_between_objects value="3" level="0" />
+<IF4 value="0" level="0" />
+<IF4_per_member_function value="********" level="0" />
+<IF4_visible value="0" level="0" />
+<IF4_visible_per_member_function value="********" level="0" />
+<IF4_concrete value="0" level="0" />
+<IF4_concrete_per_member_function value="********" level="0" />
+</module_summary>
+<module_detail>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="11" />
+<lines_of_code value="7" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="16" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</module_detail>
+<procedural_detail>
+<member_function>
+<name>Session(String,int,LocalDateTime,LocalDateTime,boolean)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="32" />
+</extent>
+<lines_of_code value="8" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="9" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>getActualEnd()</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="65" />
+</extent>
+<lines_of_code value="1" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="4" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>getActualStart()</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="59" />
+</extent>
+<lines_of_code value="1" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="4" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>getSessionId()</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="47" />
+</extent>
+<lines_of_code value="1" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="5" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>getWeekNumber()</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="53" />
+</extent>
+<lines_of_code value="1" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="4" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>isMakeup()</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="71" />
+</extent>
+<lines_of_code value="1" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="4" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>setActualEnd(LocalDateTime)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="85" />
+</extent>
+<lines_of_code value="1" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="4" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>setActualStart(LocalDateTime)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="79" />
+</extent>
+<lines_of_code value="1" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="5" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>setMakeup(boolean)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="91" />
+</extent>
+<lines_of_code value="1" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="4" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>toString()</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="100" />
+</extent>
+<lines_of_code value="2" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="0" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+</procedural_detail>
+<structural_detail>
+<module>
+<name>Session</name>
+<client_module>
+</client_module>
+<supplier_module>
+<name>LocalDateTime</name>
+<visible>true</visible>
+<concrete>false</concrete>
+<extent>
+<description>member variable</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="17" />
+</extent>
+<extent>
+<description>member variable</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="19" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="32" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="33" />
+</extent>
+<extent>
+<description>return type</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="59" />
+</extent>
+<extent>
+<description>return type</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="65" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="79" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="85" />
+</extent>
+<name>Serializable</name>
+<visible>true</visible>
+<concrete>true</concrete>
+<extent>
+<description>implements</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="11" />
+</extent>
+<name>String</name>
+<visible>true</visible>
+<concrete>false</concrete>
+<extent>
+<description>member variable</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="13" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="32" />
+</extent>
+<extent>
+<description>return type</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="47" />
+</extent>
+<extent>
+<description>return type</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java" line="100" />
+</extent>
+</supplier_module>
+</module>
+</structural_detail>
+</CCCC_Project>

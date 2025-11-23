@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Detailed report on module AcademicOfficerService-->
+<CCCC_Project>
+<module_summary>
+<lines_of_code value="100" level="0" />
+<lines_of_code_per_member_function value="******" level="0" />
+<McCabes_cyclomatic_complexity value="16" level="0" />
+<McCabes_cyclomatic_complexity_per_member_function value="******" level="2" />
+<lines_of_code value="89" level="0" />
+<lines_of_code_per_member_function value="********" level="2" />
+<lines_of_code_per_line_of_comment value="1.124" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="0.180" level="0" />
+<weighted_methods_per_class_unity value="7" level="0" />
+<weighted_methods_per_class_visibility value="0" level="0" />
+<depth_of_inheritance_tree value="1" level="0" />
+<number_of_children value="0" level="0" />
+<coupling_between_objects value="4" level="0" />
+<IF4 value="0" level="0" />
+<IF4_per_member_function value="********" level="0" />
+<IF4_visible value="0" level="0" />
+<IF4_visible_per_member_function value="********" level="0" />
+<IF4_concrete value="0" level="0" />
+<IF4_concrete_per_member_function value="********" level="0" />
+</module_summary>
+<module_detail>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="17" />
+<lines_of_code value="1" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="6" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</module_detail>
+<procedural_detail>
+<member_function>
+<name>assignInstructor(String,String)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="131" />
+</extent>
+<lines_of_code value="5" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="6" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>assignRoom(String,String)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="156" />
+</extent>
+<lines_of_code value="6" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="6" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>assignRoomInBuilding(String,String,String)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="171" />
+</extent>
+<lines_of_code value="10" level="0" />
+<McCabes_cyclomatic_complexity value="1" level="0" />
+<lines_of_comment value="9" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>assignTAs(String,)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="143" />
+</extent>
+<lines_of_code value="5" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="7" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>createSection(String,String,String,,String,LocalDateTime,LocalDateTime)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="33" />
+</extent>
+<lines_of_code value="21" level="0" />
+<McCabes_cyclomatic_complexity value="1" level="0" />
+<lines_of_comment value="21" level="0" />
+<lines_of_code_per_line_of_comment value="1.000" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>updateSection(String,String,String,,String,LocalDateTime,LocalDateTime)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="78" />
+</extent>
+<lines_of_code value="34" level="1" />
+<McCabes_cyclomatic_complexity value="11" level="1" />
+<lines_of_comment value="23" level="0" />
+<lines_of_code_per_line_of_comment value="1.478" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="0.478" level="0" />
+</member_function>
+<member_function>
+<name>updateWeeklySchedule(String,LocalDateTime,LocalDateTime)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="194" />
+</extent>
+<lines_of_code value="18" level="0" />
+<McCabes_cyclomatic_complexity value="3" level="0" />
+<lines_of_comment value="11" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+</procedural_detail>
+<structural_detail>
+<module>
+<name>AcademicOfficerService</name>
+<client_module>
+</client_module>
+<supplier_module>
+<name>BaseService</name>
+<visible>true</visible>
+<concrete>true</concrete>
+<extent>
+<description>extends</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="17" />
+</extent>
+<name>LocalDateTime</name>
+<visible>true</visible>
+<concrete>false</concrete>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="38" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="39" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="83" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="84" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="195" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="196" />
+</extent>
+<name>Section</name>
+<visible>true</visible>
+<concrete>false</concrete>
+<extent>
+<description>return type</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="33" />
+</extent>
+<extent>
+<description>return type</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="78" />
+</extent>
+<name>String</name>
+<visible>true</visible>
+<concrete>false</concrete>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="33" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="34" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="35" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="37" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="78" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="79" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="80" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="82" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="131" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="131" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="143" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="156" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="156" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="171" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="171" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="171" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="194" />
+</extent>
+</supplier_module>
+</module>
+</structural_detail>
+</CCCC_Project>

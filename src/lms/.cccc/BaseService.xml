@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Detailed report on module BaseService-->
+<CCCC_Project>
+<module_summary>
+<lines_of_code value="82" level="0" />
+<lines_of_code_per_member_function value="******" level="0" />
+<McCabes_cyclomatic_complexity value="3" level="0" />
+<McCabes_cyclomatic_complexity_per_member_function value="******" level="2" />
+<lines_of_code value="82" level="0" />
+<lines_of_code_per_member_function value="********" level="2" />
+<lines_of_code_per_line_of_comment value="1.000" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+<weighted_methods_per_class_unity value="11" level="0" />
+<weighted_methods_per_class_visibility value="0" level="0" />
+<depth_of_inheritance_tree value="0" level="0" />
+<number_of_children value="4" level="0" />
+<coupling_between_objects value="15" level="0" />
+<IF4 value="1936" level="2" />
+<IF4_per_member_function value="********" level="2" />
+<IF4_visible value="1936" level="2" />
+<IF4_visible_per_member_function value="********" level="2" />
+<IF4_concrete value="0" level="0" />
+<IF4_concrete_per_member_function value="********" level="0" />
+</module_summary>
+<module_detail>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="19" />
+<lines_of_code value="2" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="6" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</module_detail>
+<procedural_detail>
+<member_function>
+<name>addScheduleIfMissing(Schedule)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="181" />
+</extent>
+<lines_of_code value="8" level="0" />
+<McCabes_cyclomatic_complexity value="2" level="0" />
+<lines_of_comment value="7" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>deriveWeekNumber(LocalDateTime)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="122" />
+</extent>
+<lines_of_code value="7" level="0" />
+<McCabes_cyclomatic_complexity value="1" level="0" />
+<lines_of_comment value="7" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>newIdentifier(String)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="136" />
+</extent>
+<lines_of_code value="3" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="7" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>persistAll()</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="145" />
+</extent>
+<lines_of_code value="13" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="5" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>requireBuilding(String)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="107" />
+</extent>
+<lines_of_code value="7" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="7" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>requireCourse(String)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="47" />
+</extent>
+<lines_of_code value="7" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="7" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>requireInstructor(String)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="62" />
+</extent>
+<lines_of_code value="7" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="7" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>requireRoom(String)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="92" />
+</extent>
+<lines_of_code value="7" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="7" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>requireSection(String)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="32" />
+</extent>
+<lines_of_code value="7" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="8" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>requireTA(String)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="77" />
+</extent>
+<lines_of_code value="7" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="7" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+<member_function>
+<name>requireTimeSheetEntry(String)</name>
+<extent>
+<description>definition</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="167" />
+</extent>
+<lines_of_code value="7" level="0" />
+<McCabes_cyclomatic_complexity value="0" level="0" />
+<lines_of_comment value="7" level="0" />
+<lines_of_code_per_line_of_comment value="------" level="0" />
+<McCabes_cyclomatic_complexity_per_line_of_comment value="------" level="0" />
+</member_function>
+</procedural_detail>
+<structural_detail>
+<module>
+<name>BaseService</name>
+<client_module>
+<name>AcademicOfficerService</name>
+<visible>true</visible>
+<concrete>true</concrete>
+<extent>
+<description>extends</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java" line="17" />
+</extent>
+<name>AttendantService</name>
+<visible>true</visible>
+<concrete>true</concrete>
+<extent>
+<description>extends</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AttendantService.java" line="12" />
+</extent>
+<name>HODReportService</name>
+<visible>true</visible>
+<concrete>true</concrete>
+<extent>
+<description>extends</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\HODReportService.java" line="16" />
+</extent>
+<name>InstructorService</name>
+<visible>true</visible>
+<concrete>true</concrete>
+<extent>
+<description>extends</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\InstructorService.java" line="10" />
+</extent>
+</client_module>
+<supplier_module>
+<name>Building</name>
+<visible>true</visible>
+<concrete>false</concrete>
+<extent>
+<description>return type</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="107" />
+</extent>
+<name>Course</name>
+<visible>true</visible>
+<concrete>false</concrete>
+<extent>
+<description>return type</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="47" />
+</extent>
+<name>Database</name>
+<visible>true</visible>
+<concrete>false</concrete>
+<extent>
+<description>member variable</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="22" />
+</extent>
+<name>Instructor</name>
+<visible>true</visible>
+<concrete>false</concrete>
+<extent>
+<description>return type</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="62" />
+</extent>
+<name>LocalDateTime</name>
+<visible>true</visible>
+<concrete>false</concrete>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="122" />
+</extent>
+<name>Room</name>
+<visible>true</visible>
+<concrete>false</concrete>
+<extent>
+<description>return type</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="92" />
+</extent>
+<name>Schedule</name>
+<visible>true</visible>
+<concrete>false</concrete>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="181" />
+</extent>
+<name>Section</name>
+<visible>true</visible>
+<concrete>false</concrete>
+<extent>
+<description>return type</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="32" />
+</extent>
+<name>String</name>
+<visible>true</visible>
+<concrete>false</concrete>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="32" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="47" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="62" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="77" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="92" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="107" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="136" />
+</extent>
+<extent>
+<description>return type</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="136" />
+</extent>
+<extent>
+<description>normal parameter</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="167" />
+</extent>
+<name>TA</name>
+<visible>true</visible>
+<concrete>false</concrete>
+<extent>
+<description>return type</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="77" />
+</extent>
+<name>TimeSheetEntry</name>
+<visible>true</visible>
+<concrete>false</concrete>
+<extent>
+<description>return type</description>
+<source_reference file="C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java" line="167" />
+</extent>
+</supplier_module>
+</module>
+</structural_detail>
+</CCCC_Project>

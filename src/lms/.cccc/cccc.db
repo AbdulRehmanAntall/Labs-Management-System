@@ -1,0 +1,454 @@
+CCCC_Module@AcademicOfficer@class@
+CCCC_ModExt@AcademicOfficer@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\AcademicOfficer.java@5@definition@?????@LOC:4 COM:0 MVG:0@?@d@
+CCCC_Module@AcademicOfficerService@class@
+CCCC_ModExt@AcademicOfficerService@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@17@definition@?????@LOC:1 COM:6 MVG:0@?@d@
+CCCC_Module@Attendant@class@
+CCCC_ModExt@Attendant@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@8@definition@?????@LOC:5 COM:13 MVG:0@?@d@
+CCCC_Module@AttendantService@class@
+CCCC_ModExt@AttendantService@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AttendantService.java@12@definition@?????@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Module@BaseService@class@
+CCCC_ModExt@BaseService@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@19@definition@?????@LOC:2 COM:6 MVG:0@?@d@
+CCCC_Module@BinaryStore@class@
+CCCC_ModExt@BinaryStore@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\storage\BinaryStore.java@6@definition@?????@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Module@Building@class@
+CCCC_ModExt@Building@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Building.java@7@definition@?????@LOC:4 COM:0 MVG:0@?@d@
+CCCC_Module@ConsoleTableFormatter@class@
+CCCC_ModExt@ConsoleTableFormatter@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\util\ConsoleTableFormatter.java@7@definition@?????@LOC:4 COM:0 MVG:1@?@d@
+CCCC_Module@Course@class@
+CCCC_ModExt@Course@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Course.java@5@definition@?????@LOC:5 COM:0 MVG:0@?@d@
+CCCC_Module@CsvExporter@class@
+CCCC_ModExt@CsvExporter@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\util\CsvExporter.java@7@definition@?????@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Module@Database@class@
+CCCC_ModExt@Database@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\storage\Database.java@8@definition@?????@LOC:2 COM:1 MVG:0@?@d@
+CCCC_Module@DateTimeFormatter@@
+CCCC_Module@HOD@class@
+CCCC_ModExt@HOD@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\HOD.java@4@definition@?????@LOC:4 COM:0 MVG:0@?@d@
+CCCC_Module@HODReportService@class@
+CCCC_ModExt@HODReportService@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\HODReportService.java@16@definition@?????@LOC:4 COM:1 MVG:0@?@d@
+CCCC_Module@Instructor@class@
+CCCC_ModExt@Instructor@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Instructor.java@5@definition@?????@LOC:5 COM:0 MVG:0@?@d@
+CCCC_Module@InstructorService@class@
+CCCC_ModExt@InstructorService@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\InstructorService.java@10@definition@?????@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Module@LocalDateTime@@
+CCCC_Module@Main@class@
+CCCC_ModExt@Main@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\Main.java@25@definition@?????@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Module@Room@class@
+CCCC_ModExt@Room@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@5@definition@?????@LOC:6 COM:0 MVG:0@?@d@
+CCCC_Module@Schedule@class@
+CCCC_ModExt@Schedule@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Schedule.java@6@definition@?????@LOC:5 COM:0 MVG:0@?@d@
+CCCC_Module@Section@class@
+CCCC_ModExt@Section@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Section.java@7@definition@?????@LOC:4 COM:0 MVG:0@?@d@
+CCCC_Module@SeedData@class@
+CCCC_ModExt@SeedData@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\seed\SeedData.java@18@definition@?????@LOC:1 COM:5 MVG:0@?@d@
+CCCC_Module@Serializable@@
+CCCC_Module@Session@class@
+CCCC_ModExt@Session@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@11@definition@?????@LOC:7 COM:16 MVG:0@?@d@
+CCCC_Module@String@@
+CCCC_Module@String[]@@
+CCCC_Module@TA@class@
+CCCC_ModExt@TA@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TA.java@5@definition@?????@LOC:5 COM:0 MVG:0@?@d@
+CCCC_Module@TestLoad@class@
+CCCC_ModExt@TestLoad@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\testload\TestLoad.java@7@definition@?????@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Module@TimeSheetEntry@class@
+CCCC_ModExt@TimeSheetEntry@class@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TimeSheetEntry.java@7@definition@?????@LOC:3 COM:0 MVG:0@?@d@
+CCCC_Module@char@builtin@
+CCCC_ModExt@char@builtin@<nofile>@0@builtin definition@d?????@@0@d@
+CCCC_Module@double@builtin@
+CCCC_ModExt@double@builtin@<nofile>@0@builtin definition@d?????@@0@d@
+CCCC_Module@float@builtin@
+CCCC_ModExt@float@builtin@<nofile>@0@builtin definition@d?????@@0@d@
+CCCC_Module@int@builtin@
+CCCC_ModExt@int@builtin@<nofile>@0@builtin definition@d?????@@0@d@
+CCCC_Module@long@builtin@
+CCCC_ModExt@long@builtin@<nofile>@0@builtin definition@d?????@@0@d@
+CCCC_Module@void@builtin@
+CCCC_ModExt@void@builtin@<nofile>@0@builtin definition@d?????@@0@d@
+CCCC_Member@AcademicOfficer@AcademicOfficer@@(String)@
+CCCC_MemExt@AcademicOfficer@AcademicOfficer@@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\AcademicOfficer.java@8@definition@????0@LOC:3 COM:0 MVG:0@?@d@
+CCCC_Member@AcademicOfficer@getName@String@()@
+CCCC_MemExt@AcademicOfficer@getName@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\AcademicOfficer.java@12@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@AcademicOfficer@setName@void@(String)@
+CCCC_MemExt@AcademicOfficer@setName@void@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\AcademicOfficer.java@13@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@AcademicOfficer@toString@String@()@
+CCCC_MemExt@AcademicOfficer@toString@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\AcademicOfficer.java@16@definition@????0@LOC:3 COM:0 MVG:0@?@d@
+CCCC_Member@AcademicOfficerService@assignInstructor@void@(String,String)@
+CCCC_MemExt@AcademicOfficerService@assignInstructor@void@(String,String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@131@definition@????0@LOC:5 COM:6 MVG:0@?@d@
+CCCC_Member@AcademicOfficerService@assignRoom@void@(String,String)@
+CCCC_MemExt@AcademicOfficerService@assignRoom@void@(String,String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@156@definition@????0@LOC:6 COM:6 MVG:0@?@d@
+CCCC_Member@AcademicOfficerService@assignRoomInBuilding@void@(String,String,String)@
+CCCC_MemExt@AcademicOfficerService@assignRoomInBuilding@void@(String,String,String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@171@definition@????0@LOC:10 COM:9 MVG:1@?@d@
+CCCC_Member@AcademicOfficerService@assignTAs@void@(String,)@
+CCCC_MemExt@AcademicOfficerService@assignTAs@void@(String,)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@143@definition@????0@LOC:5 COM:7 MVG:0@?@d@
+CCCC_Member@AcademicOfficerService@createSection@Section@(String,String,String,,String,LocalDateTime,LocalDateTime)@
+CCCC_MemExt@AcademicOfficerService@createSection@Section@(String,String,String,,String,LocalDateTime,LocalDateTime)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@33@definition@????0@LOC:21 COM:21 MVG:1@?@d@
+CCCC_Member@AcademicOfficerService@updateSection@Section@(String,String,String,,String,LocalDateTime,LocalDateTime)@
+CCCC_MemExt@AcademicOfficerService@updateSection@Section@(String,String,String,,String,LocalDateTime,LocalDateTime)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@78@definition@????0@LOC:34 COM:23 MVG:11@?@d@
+CCCC_Member@AcademicOfficerService@updateWeeklySchedule@void@(String,LocalDateTime,LocalDateTime)@
+CCCC_MemExt@AcademicOfficerService@updateWeeklySchedule@void@(String,LocalDateTime,LocalDateTime)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@194@definition@????0@LOC:18 COM:11 MVG:3@?@d@
+CCCC_Member@Attendant@Attendant@@(String,String,Building)@
+CCCC_MemExt@Attendant@Attendant@@(String,String,Building)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@23@definition@????0@LOC:5 COM:7 MVG:0@?@d@
+CCCC_Member@Attendant@getBuilding@Building@()@
+CCCC_MemExt@Attendant@getBuilding@Building@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@67@definition@????0@LOC:3 COM:4 MVG:0@?@d@
+CCCC_Member@Attendant@getId@String@()@
+CCCC_MemExt@Attendant@getId@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@35@definition@????0@LOC:3 COM:5 MVG:0@?@d@
+CCCC_Member@Attendant@getName@String@()@
+CCCC_MemExt@Attendant@getName@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@51@definition@????0@LOC:3 COM:4 MVG:0@?@d@
+CCCC_Member@Attendant@setBuilding@void@(Building)@
+CCCC_MemExt@Attendant@setBuilding@void@(Building)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@75@definition@????0@LOC:3 COM:4 MVG:0@?@d@
+CCCC_Member@Attendant@setId@void@(String)@
+CCCC_MemExt@Attendant@setId@void@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@43@definition@????0@LOC:3 COM:4 MVG:0@?@d@
+CCCC_Member@Attendant@setName@void@(String)@
+CCCC_MemExt@Attendant@setName@void@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@59@definition@????0@LOC:3 COM:4 MVG:0@?@d@
+CCCC_Member@Attendant@toString@String@()@
+CCCC_MemExt@Attendant@toString@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@86@definition@????0@LOC:3 COM:0 MVG:1@?@d@
+CCCC_Member@BaseService@addScheduleIfMissing@void@(Schedule)@
+CCCC_MemExt@BaseService@addScheduleIfMissing@void@(Schedule)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@181@definition@????1@LOC:8 COM:7 MVG:2@?@d@
+CCCC_Member@BaseService@deriveWeekNumber@int@(LocalDateTime)@
+CCCC_MemExt@BaseService@deriveWeekNumber@int@(LocalDateTime)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@122@definition@????1@LOC:7 COM:7 MVG:1@?@d@
+CCCC_Member@BaseService@newIdentifier@String@(String)@
+CCCC_MemExt@BaseService@newIdentifier@String@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@136@definition@????1@LOC:3 COM:7 MVG:0@?@d@
+CCCC_Member@BaseService@persistAll@void@()@
+CCCC_MemExt@BaseService@persistAll@void@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@145@definition@????1@LOC:13 COM:5 MVG:0@?@d@
+CCCC_Member@BaseService@requireBuilding@Building@(String)@
+CCCC_MemExt@BaseService@requireBuilding@Building@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@107@definition@????1@LOC:7 COM:7 MVG:0@?@d@
+CCCC_Member@BaseService@requireCourse@Course@(String)@
+CCCC_MemExt@BaseService@requireCourse@Course@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@47@definition@????1@LOC:7 COM:7 MVG:0@?@d@
+CCCC_Member@BaseService@requireInstructor@Instructor@(String)@
+CCCC_MemExt@BaseService@requireInstructor@Instructor@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@62@definition@????1@LOC:7 COM:7 MVG:0@?@d@
+CCCC_Member@BaseService@requireRoom@Room@(String)@
+CCCC_MemExt@BaseService@requireRoom@Room@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@92@definition@????1@LOC:7 COM:7 MVG:0@?@d@
+CCCC_Member@BaseService@requireSection@Section@(String)@
+CCCC_MemExt@BaseService@requireSection@Section@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@32@definition@????1@LOC:7 COM:8 MVG:0@?@d@
+CCCC_Member@BaseService@requireTA@TA@(String)@
+CCCC_MemExt@BaseService@requireTA@TA@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@77@definition@????1@LOC:7 COM:7 MVG:0@?@d@
+CCCC_Member@BaseService@requireTimeSheetEntry@TimeSheetEntry@(String)@
+CCCC_MemExt@BaseService@requireTimeSheetEntry@TimeSheetEntry@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@167@definition@????1@LOC:7 COM:7 MVG:0@?@d@
+CCCC_Member@ConsoleTableFormatter@ConsoleTableFormatter@@()@
+CCCC_MemExt@ConsoleTableFormatter@ConsoleTableFormatter@@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\util\ConsoleTableFormatter.java@9@definition@????2@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@ConsoleTableFormatter@printTable@void@(String,,)@
+CCCC_MemExt@ConsoleTableFormatter@printTable@void@(String,,)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\util\ConsoleTableFormatter.java@11@definition@????0@LOC:6 COM:0 MVG:2@?@d@
+CCCC_Member@Course@Course@@(String,String)@
+CCCC_MemExt@Course@Course@@(String,String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Course.java@9@definition@????0@LOC:4 COM:0 MVG:0@?@d@
+CCCC_Member@Course@getCourseCode@String@()@
+CCCC_MemExt@Course@getCourseCode@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Course.java@14@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@Course@getCourseName@String@()@
+CCCC_MemExt@Course@getCourseName@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Course.java@17@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@Course@setCourseCode@void@(String)@
+CCCC_MemExt@Course@setCourseCode@void@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Course.java@15@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@Course@setCourseName@void@(String)@
+CCCC_MemExt@Course@setCourseName@void@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Course.java@18@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@Course@toString@String@()@
+CCCC_MemExt@Course@toString@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Course.java@21@definition@????0@LOC:3 COM:0 MVG:0@?@d@
+CCCC_Member@CsvExporter@CsvExporter@@()@
+CCCC_MemExt@CsvExporter@CsvExporter@@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\util\CsvExporter.java@9@definition@????2@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@CsvExporter@export@void@(String,,)@
+CCCC_MemExt@CsvExporter@export@void@(String,,)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\util\CsvExporter.java@11@definition@????0@LOC:12 COM:0 MVG:4@?@d@
+CCCC_Member@HOD@HOD@@(String)@
+CCCC_MemExt@HOD@HOD@@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\HOD.java@7@definition@????0@LOC:3 COM:0 MVG:0@?@d@
+CCCC_Member@HOD@getName@String@()@
+CCCC_MemExt@HOD@getName@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\HOD.java@11@definition@????0@LOC:3 COM:0 MVG:0@?@d@
+CCCC_Member@HOD@setName@void@(String)@
+CCCC_MemExt@HOD@setName@void@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\HOD.java@15@definition@????0@LOC:3 COM:0 MVG:0@?@d@
+CCCC_Member@HOD@toString@String@()@
+CCCC_MemExt@HOD@toString@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\HOD.java@20@definition@????0@LOC:3 COM:0 MVG:0@?@d@
+CCCC_Member@HODReportService@HODReportService@@()@
+CCCC_MemExt@HODReportService@HODReportService@@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\HODReportService.java@29@definition@?????@LOC:2 COM:0 MVG:0@?@d@
+CCCC_MemExt@HODReportService@HODReportService@@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\HODReportService.java@31@definition@?????@LOC:0 COM:0 MVG:0@?@d@
+CCCC_Member@HODReportService@printWeeklyScheduleReport@void@(boolean)@
+CCCC_MemExt@HODReportService@printWeeklyScheduleReport@void@(boolean)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\HODReportService.java@24@definition@????0@LOC:5 COM:0 MVG:0@?@d@
+CCCC_Member@Instructor@Instructor@@(String,String)@
+CCCC_MemExt@Instructor@Instructor@@(String,String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Instructor.java@9@definition@????0@LOC:4 COM:0 MVG:0@?@d@
+CCCC_Member@Instructor@getInstructorId@String@()@
+CCCC_MemExt@Instructor@getInstructorId@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Instructor.java@14@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@Instructor@getName@String@()@
+CCCC_MemExt@Instructor@getName@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Instructor.java@17@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@Instructor@setInstructorId@void@(String)@
+CCCC_MemExt@Instructor@setInstructorId@void@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Instructor.java@15@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@Instructor@setName@void@(String)@
+CCCC_MemExt@Instructor@setName@void@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Instructor.java@18@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@Instructor@toString@String@()@
+CCCC_MemExt@Instructor@toString@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Instructor.java@21@definition@????0@LOC:3 COM:0 MVG:0@?@d@
+CCCC_Member@Room@Room@@(String,String,Building)@
+CCCC_MemExt@Room@Room@@(String,String,Building)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@10@definition@????0@LOC:5 COM:0 MVG:0@?@d@
+CCCC_Member@Room@getBuilding@Building@()@
+CCCC_MemExt@Room@getBuilding@Building@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@22@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@Room@getRoomId@String@()@
+CCCC_MemExt@Room@getRoomId@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@16@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@Room@getRoomNumber@String@()@
+CCCC_MemExt@Room@getRoomNumber@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@19@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@Room@setBuilding@void@(Building)@
+CCCC_MemExt@Room@setBuilding@void@(Building)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@23@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@Room@setRoomId@void@(String)@
+CCCC_MemExt@Room@setRoomId@void@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@17@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@Room@setRoomNumber@void@(String)@
+CCCC_MemExt@Room@setRoomNumber@void@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@20@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@Room@toString@String@()@
+CCCC_MemExt@Room@toString@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@26@definition@????0@LOC:3 COM:0 MVG:0@?@d@
+CCCC_Member@Schedule@Schedule@@(LocalDateTime,LocalDateTime)@
+CCCC_MemExt@Schedule@Schedule@@(LocalDateTime,LocalDateTime)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Schedule.java@10@definition@????0@LOC:4 COM:0 MVG:0@?@d@
+CCCC_Member@Schedule@getExpectedEnd@LocalDateTime@()@
+CCCC_MemExt@Schedule@getExpectedEnd@LocalDateTime@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Schedule.java@18@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@Schedule@getExpectedStart@LocalDateTime@()@
+CCCC_MemExt@Schedule@getExpectedStart@LocalDateTime@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Schedule.java@15@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@Schedule@setExpectedEnd@void@(LocalDateTime)@
+CCCC_MemExt@Schedule@setExpectedEnd@void@(LocalDateTime)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Schedule.java@19@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@Schedule@setExpectedStart@void@(LocalDateTime)@
+CCCC_MemExt@Schedule@setExpectedStart@void@(LocalDateTime)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Schedule.java@16@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@Schedule@toString@String@()@
+CCCC_MemExt@Schedule@toString@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Schedule.java@22@definition@????0@LOC:3 COM:0 MVG:0@?@d@
+CCCC_Member@SeedData@seedDatabase@void@(Database)@
+CCCC_MemExt@SeedData@seedDatabase@void@(Database)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\seed\SeedData.java@26@definition@????0@LOC:22 COM:11 MVG:0@?@d@
+CCCC_Member@Session@Session@@(String,int,LocalDateTime,LocalDateTime,boolean)@
+CCCC_MemExt@Session@Session@@(String,int,LocalDateTime,LocalDateTime,boolean)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@32@definition@????0@LOC:8 COM:9 MVG:0@?@d@
+CCCC_Member@Session@getActualEnd@LocalDateTime@()@
+CCCC_MemExt@Session@getActualEnd@LocalDateTime@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@65@definition@????0@LOC:1 COM:4 MVG:0@?@d@
+CCCC_Member@Session@getActualStart@LocalDateTime@()@
+CCCC_MemExt@Session@getActualStart@LocalDateTime@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@59@definition@????0@LOC:1 COM:4 MVG:0@?@d@
+CCCC_Member@Session@getSessionId@String@()@
+CCCC_MemExt@Session@getSessionId@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@47@definition@????0@LOC:1 COM:5 MVG:0@?@d@
+CCCC_Member@Session@getWeekNumber@int@()@
+CCCC_MemExt@Session@getWeekNumber@int@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@53@definition@????0@LOC:1 COM:4 MVG:0@?@d@
+CCCC_Member@Session@isMakeup@boolean@()@
+CCCC_MemExt@Session@isMakeup@boolean@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@71@definition@????0@LOC:1 COM:4 MVG:0@?@d@
+CCCC_Member@Session@setActualEnd@void@(LocalDateTime)@
+CCCC_MemExt@Session@setActualEnd@void@(LocalDateTime)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@85@definition@????0@LOC:1 COM:4 MVG:0@?@d@
+CCCC_Member@Session@setActualStart@void@(LocalDateTime)@
+CCCC_MemExt@Session@setActualStart@void@(LocalDateTime)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@79@definition@????0@LOC:1 COM:5 MVG:0@?@d@
+CCCC_Member@Session@setMakeup@void@(boolean)@
+CCCC_MemExt@Session@setMakeup@void@(boolean)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@91@definition@????0@LOC:1 COM:4 MVG:0@?@d@
+CCCC_Member@Session@toString@String@()@
+CCCC_MemExt@Session@toString@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@100@definition@????0@LOC:2 COM:0 MVG:0@?@d@
+CCCC_Member@TA@TA@@(String,String)@
+CCCC_MemExt@TA@TA@@(String,String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TA.java@9@definition@????0@LOC:4 COM:0 MVG:0@?@d@
+CCCC_Member@TA@getName@String@()@
+CCCC_MemExt@TA@getName@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TA.java@17@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@TA@getTaId@String@()@
+CCCC_MemExt@TA@getTaId@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TA.java@14@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@TA@setName@void@(String)@
+CCCC_MemExt@TA@setName@void@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TA.java@18@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@TA@setTaId@void@(String)@
+CCCC_MemExt@TA@setTaId@void@(String)@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TA.java@15@definition@????0@LOC:1 COM:0 MVG:0@?@d@
+CCCC_Member@TA@toString@String@()@
+CCCC_MemExt@TA@toString@String@()@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TA.java@21@definition@????0@LOC:3 COM:0 MVG:0@?@d@
+CCCC_Member@TestLoad@main@void@(String[])@
+CCCC_MemExt@TestLoad@main@void@(String[])@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\testload\TestLoad.java@9@definition@????0@LOC:11 COM:0 MVG:0@?@d@
+CCCC_UseRel@Serializable@AcademicOfficer@
+CCCC_UseExt@Serializable@AcademicOfficer@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\AcademicOfficer.java@5@implements@????0@*@?@I@
+CCCC_UseRel@String@AcademicOfficer@
+CCCC_UseExt@String@AcademicOfficer@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\AcademicOfficer.java@6@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@String@AcademicOfficer@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\AcademicOfficer.java@8@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficer@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\AcademicOfficer.java@12@return type@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficer@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\AcademicOfficer.java@13@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficer@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\AcademicOfficer.java@16@return type@????0@*@?@p@
+CCCC_UseRel@BaseService@AcademicOfficerService@
+CCCC_UseExt@BaseService@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@17@extends@????0@*@?@I@
+CCCC_UseRel@LocalDateTime@AcademicOfficerService@
+CCCC_UseExt@LocalDateTime@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@38@normal parameter@????0@*@?@p@
+CCCC_UseExt@LocalDateTime@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@39@normal parameter@????0@*@?@p@
+CCCC_UseExt@LocalDateTime@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@83@normal parameter@????0@*@?@p@
+CCCC_UseExt@LocalDateTime@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@84@normal parameter@????0@*@?@p@
+CCCC_UseExt@LocalDateTime@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@195@normal parameter@????0@*@?@p@
+CCCC_UseExt@LocalDateTime@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@196@normal parameter@????0@*@?@p@
+CCCC_UseRel@Section@AcademicOfficerService@
+CCCC_UseExt@Section@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@33@return type@????0@*@?@p@
+CCCC_UseExt@Section@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@78@return type@????0@*@?@p@
+CCCC_UseRel@String@AcademicOfficerService@
+CCCC_UseExt@String@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@33@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@34@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@35@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@37@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@78@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@79@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@80@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@82@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@131@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@131@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@143@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@156@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@156@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@171@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@171@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@171@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@AcademicOfficerService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AcademicOfficerService.java@194@normal parameter@????0@*@?@p@
+CCCC_UseRel@Building@Attendant@
+CCCC_UseExt@Building@Attendant@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@14@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@Building@Attendant@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@23@normal parameter@????0@*@?@p@
+CCCC_UseExt@Building@Attendant@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@67@return type@????0@*@?@p@
+CCCC_UseExt@Building@Attendant@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@75@normal parameter@????0@*@?@p@
+CCCC_UseRel@Serializable@Attendant@
+CCCC_UseExt@Serializable@Attendant@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@8@implements@????0@*@?@I@
+CCCC_UseRel@String@Attendant@
+CCCC_UseExt@String@Attendant@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@10@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@String@Attendant@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@12@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@String@Attendant@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@23@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@Attendant@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@23@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@Attendant@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@35@return type@????0@*@?@p@
+CCCC_UseExt@String@Attendant@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@43@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@Attendant@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@51@return type@????0@*@?@p@
+CCCC_UseExt@String@Attendant@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@59@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@Attendant@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@86@return type@????0@*@?@p@
+CCCC_UseRel@BaseService@AttendantService@
+CCCC_UseExt@BaseService@AttendantService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\AttendantService.java@12@extends@????0@*@?@I@
+CCCC_UseRel@Building@BaseService@
+CCCC_UseExt@Building@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@107@return type@????1@*@?@p@
+CCCC_UseRel@Course@BaseService@
+CCCC_UseExt@Course@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@47@return type@????1@*@?@p@
+CCCC_UseRel@Database@BaseService@
+CCCC_UseExt@Database@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@22@member variable@????1@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseRel@Instructor@BaseService@
+CCCC_UseExt@Instructor@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@62@return type@????1@*@?@p@
+CCCC_UseRel@LocalDateTime@BaseService@
+CCCC_UseExt@LocalDateTime@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@122@normal parameter@????1@*@?@p@
+CCCC_UseRel@Room@BaseService@
+CCCC_UseExt@Room@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@92@return type@????1@*@?@p@
+CCCC_UseRel@Schedule@BaseService@
+CCCC_UseExt@Schedule@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@181@normal parameter@????1@*@?@p@
+CCCC_UseRel@Section@BaseService@
+CCCC_UseExt@Section@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@32@return type@????1@*@?@p@
+CCCC_UseRel@String@BaseService@
+CCCC_UseExt@String@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@32@normal parameter@????1@*@?@p@
+CCCC_UseExt@String@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@47@normal parameter@????1@*@?@p@
+CCCC_UseExt@String@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@62@normal parameter@????1@*@?@p@
+CCCC_UseExt@String@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@77@normal parameter@????1@*@?@p@
+CCCC_UseExt@String@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@92@normal parameter@????1@*@?@p@
+CCCC_UseExt@String@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@107@normal parameter@????1@*@?@p@
+CCCC_UseExt@String@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@136@normal parameter@????1@*@?@p@
+CCCC_UseExt@String@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@136@return type@????1@*@?@p@
+CCCC_UseExt@String@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@167@normal parameter@????1@*@?@p@
+CCCC_UseRel@TA@BaseService@
+CCCC_UseExt@TA@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@77@return type@????1@*@?@p@
+CCCC_UseRel@TimeSheetEntry@BaseService@
+CCCC_UseExt@TimeSheetEntry@BaseService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\BaseService.java@167@return type@????1@*@?@p@
+CCCC_UseRel@Serializable@Building@
+CCCC_UseExt@Serializable@Building@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Building.java@7@implements@????0@*@?@I@
+CCCC_UseRel@String@Building@
+CCCC_UseExt@String@Building@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Building.java@8@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@String@Building@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Building.java@9@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@String@Building@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Building.java@10@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseRel@String@ConsoleTableFormatter@
+CCCC_UseExt@String@ConsoleTableFormatter@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\util\ConsoleTableFormatter.java@11@normal parameter@????0@*@?@p@
+CCCC_UseRel@Serializable@Course@
+CCCC_UseExt@Serializable@Course@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Course.java@5@implements@????0@*@?@I@
+CCCC_UseRel@String@Course@
+CCCC_UseExt@String@Course@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Course.java@6@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@String@Course@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Course.java@7@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@String@Course@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Course.java@9@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@Course@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Course.java@9@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@Course@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Course.java@14@return type@????0@*@?@p@
+CCCC_UseExt@String@Course@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Course.java@15@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@Course@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Course.java@17@return type@????0@*@?@p@
+CCCC_UseExt@String@Course@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Course.java@18@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@Course@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Course.java@21@return type@????0@*@?@p@
+CCCC_UseRel@String@CsvExporter@
+CCCC_UseExt@String@CsvExporter@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\util\CsvExporter.java@11@normal parameter@????0@*@?@p@
+CCCC_UseRel@Serializable@Database@
+CCCC_UseExt@Serializable@Database@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\storage\Database.java@8@implements@????0@*@?@I@
+CCCC_UseRel@Serializable@HOD@
+CCCC_UseExt@Serializable@HOD@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\HOD.java@4@implements@????0@*@?@I@
+CCCC_UseRel@String@HOD@
+CCCC_UseExt@String@HOD@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\HOD.java@5@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@String@HOD@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\HOD.java@7@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@HOD@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\HOD.java@11@return type@????0@*@?@p@
+CCCC_UseExt@String@HOD@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\HOD.java@15@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@HOD@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\HOD.java@20@return type@????0@*@?@p@
+CCCC_UseRel@BaseService@HODReportService@
+CCCC_UseExt@BaseService@HODReportService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\HODReportService.java@16@extends@????0@*@?@I@
+CCCC_UseRel@DateTimeFormatter@HODReportService@
+CCCC_UseExt@DateTimeFormatter@HODReportService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\HODReportService.java@18@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseRel@String@HODReportService@
+CCCC_UseExt@String@HODReportService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\HODReportService.java@22@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseRel@Serializable@Instructor@
+CCCC_UseExt@Serializable@Instructor@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Instructor.java@5@implements@????0@*@?@I@
+CCCC_UseRel@String@Instructor@
+CCCC_UseExt@String@Instructor@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Instructor.java@6@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@String@Instructor@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Instructor.java@7@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@String@Instructor@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Instructor.java@9@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@Instructor@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Instructor.java@9@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@Instructor@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Instructor.java@14@return type@????0@*@?@p@
+CCCC_UseExt@String@Instructor@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Instructor.java@15@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@Instructor@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Instructor.java@17@return type@????0@*@?@p@
+CCCC_UseExt@String@Instructor@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Instructor.java@18@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@Instructor@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Instructor.java@21@return type@????0@*@?@p@
+CCCC_UseRel@BaseService@InstructorService@
+CCCC_UseExt@BaseService@InstructorService@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\service\InstructorService.java@10@extends@????0@*@?@I@
+CCCC_UseRel@Building@Room@
+CCCC_UseExt@Building@Room@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@8@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@Building@Room@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@10@normal parameter@????0@*@?@p@
+CCCC_UseExt@Building@Room@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@22@return type@????0@*@?@p@
+CCCC_UseExt@Building@Room@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@23@normal parameter@????0@*@?@p@
+CCCC_UseRel@Serializable@Room@
+CCCC_UseExt@Serializable@Room@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@5@implements@????0@*@?@I@
+CCCC_UseRel@String@Room@
+CCCC_UseExt@String@Room@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@6@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@String@Room@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@7@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@String@Room@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@10@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@Room@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@10@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@Room@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@16@return type@????0@*@?@p@
+CCCC_UseExt@String@Room@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@17@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@Room@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@19@return type@????0@*@?@p@
+CCCC_UseExt@String@Room@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@20@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@Room@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@26@return type@????0@*@?@p@
+CCCC_UseRel@LocalDateTime@Schedule@
+CCCC_UseExt@LocalDateTime@Schedule@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Schedule.java@7@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@LocalDateTime@Schedule@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Schedule.java@8@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@LocalDateTime@Schedule@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Schedule.java@10@normal parameter@????0@*@?@p@
+CCCC_UseExt@LocalDateTime@Schedule@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Schedule.java@10@normal parameter@????0@*@?@p@
+CCCC_UseExt@LocalDateTime@Schedule@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Schedule.java@15@return type@????0@*@?@p@
+CCCC_UseExt@LocalDateTime@Schedule@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Schedule.java@16@normal parameter@????0@*@?@p@
+CCCC_UseExt@LocalDateTime@Schedule@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Schedule.java@18@return type@????0@*@?@p@
+CCCC_UseExt@LocalDateTime@Schedule@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Schedule.java@19@normal parameter@????0@*@?@p@
+CCCC_UseRel@Serializable@Schedule@
+CCCC_UseExt@Serializable@Schedule@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Schedule.java@6@implements@????0@*@?@I@
+CCCC_UseRel@String@Schedule@
+CCCC_UseExt@String@Schedule@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Schedule.java@22@return type@????0@*@?@p@
+CCCC_UseRel@Course@Section@
+CCCC_UseExt@Course@Section@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Section.java@9@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseRel@Instructor@Section@
+CCCC_UseExt@Instructor@Section@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Section.java@10@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseRel@Serializable@Section@
+CCCC_UseExt@Serializable@Section@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Section.java@7@implements@????0@*@?@I@
+CCCC_UseRel@String@Section@
+CCCC_UseExt@String@Section@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Section.java@8@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseRel@Database@SeedData@
+CCCC_UseExt@Database@SeedData@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\seed\SeedData.java@26@normal parameter@????0@*@?@p@
+CCCC_UseRel@LocalDateTime@Session@
+CCCC_UseExt@LocalDateTime@Session@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@17@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@LocalDateTime@Session@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@19@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@LocalDateTime@Session@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@32@normal parameter@????0@*@?@p@
+CCCC_UseExt@LocalDateTime@Session@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@33@normal parameter@????0@*@?@p@
+CCCC_UseExt@LocalDateTime@Session@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@59@return type@????0@*@?@p@
+CCCC_UseExt@LocalDateTime@Session@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@65@return type@????0@*@?@p@
+CCCC_UseExt@LocalDateTime@Session@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@79@normal parameter@????0@*@?@p@
+CCCC_UseExt@LocalDateTime@Session@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@85@normal parameter@????0@*@?@p@
+CCCC_UseRel@Serializable@Session@
+CCCC_UseExt@Serializable@Session@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@11@implements@????0@*@?@I@
+CCCC_UseRel@String@Session@
+CCCC_UseExt@String@Session@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@13@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@String@Session@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@32@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@Session@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@47@return type@????0@*@?@p@
+CCCC_UseExt@String@Session@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@100@return type@????0@*@?@p@
+CCCC_UseRel@Serializable@TA@
+CCCC_UseExt@Serializable@TA@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TA.java@5@implements@????0@*@?@I@
+CCCC_UseRel@String@TA@
+CCCC_UseExt@String@TA@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TA.java@6@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@String@TA@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TA.java@7@member variable@????2@LOC:0 COM:0 MVG:0@?@h@
+CCCC_UseExt@String@TA@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TA.java@9@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@TA@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TA.java@9@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@TA@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TA.java@14@return type@????0@*@?@p@
+CCCC_UseExt@String@TA@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TA.java@15@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@TA@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TA.java@17@return type@????0@*@?@p@
+CCCC_UseExt@String@TA@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TA.java@18@normal parameter@????0@*@?@p@
+CCCC_UseExt@String@TA@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TA.java@21@return type@????0@*@?@p@
+CCCC_UseRel@String[]@TestLoad@
+CCCC_UseExt@String[]@TestLoad@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\testload\TestLoad.java@9@normal parameter@????0@*@?@p@
+CCCC_UseRel@Serializable@TimeSheetEntry@
+CCCC_UseExt@Serializable@TimeSheetEntry@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TimeSheetEntry.java@7@implements@????0@*@?@I@
+CCCC_RejExt@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\AcademicOfficer.java@1@<file scope items>@?????@LOC:2 COM:0 MVG:0@?@r@
+CCCC_RejExt@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Attendant.java@1@<file scope items>@?????@LOC:2 COM:0 MVG:0@?@r@
+CCCC_RejExt@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Course.java@1@<file scope items>@?????@LOC:2 COM:0 MVG:0@?@r@
+CCCC_RejExt@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\HOD.java@1@<file scope items>@?????@LOC:2 COM:0 MVG:0@?@r@
+CCCC_RejExt@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Instructor.java@1@<file scope items>@?????@LOC:2 COM:0 MVG:0@?@r@
+CCCC_RejExt@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Room.java@1@<file scope items>@?????@LOC:2 COM:0 MVG:0@?@r@
+CCCC_RejExt@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Schedule.java@1@<file scope items>@?????@LOC:3 COM:0 MVG:0@?@r@
+CCCC_RejExt@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\Session.java@1@<file scope items>@?????@LOC:3 COM:0 MVG:0@?@r@
+CCCC_RejExt@C:\fast\sdaProj\SDA-Project---Labs-Management-System\src\lms\model\TA.java@1@<file scope items>@?????@LOC:2 COM:0 MVG:0@?@r@
